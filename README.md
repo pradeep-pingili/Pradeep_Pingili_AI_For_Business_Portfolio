@@ -17,31 +17,23 @@ I used generative AI to explain Python errors, check syntax, and understand mode
 ## Projects Completed in This Course<br>
 
 ### Project 1 Chapter 1: Machine Learning Review<br>
-**File:** `Project_01_Machine_Learning_Review_Pingili.docx`<br>
 I worked with California housing data to see how well different models could predict home values. I mapped median house values and plotted them against median income. I compared the errors from linear regression, a decision tree, and a random forest, then reviewed results from grid search and randomized search.<br>
 
 ### Project 2 Chapter 3: Classification<br>
-**File:** `Project_02_Classification_Pingili.ipynb`<br>
 I trained an SGD classifier to identify handwritten 3s in the MNIST dataset. I used a confusion matrix to count how many 3s the model missed and how many other digits it labeled as 3s. I reviewed precision and recall to see how well the classifier handled those two mistakes.<br>
 
 ### Project 3 Chapter 5: Support Vector Machines<br>
-**File:** `Project_03_Support_Vector_Machines_Pingili.ipynb`<br>
 I used support vector machines to classify samples in the Wine dataset. I tested a linear model and scaled the features so their different measurement ranges would have less effect. I tried an SVM with an RBF kernel and used randomized search to compare values for both C and gamma.<br>
-
 ### Project 4 Chapter 6: Decision Trees<br>
-**File:** `Project_04_Decision_Trees_Pingili.ipynb`<br>
 I trained a decision tree to separate two groups of points shaped like moons. I used grid search with cross-validation to compare tree settings and checked the selected model on test data. I trained additional trees on smaller samples and used their votes to see how combining predictions affected accuracy.<br>
 
 ### Project 5 Chapter 8: Dimensionality Reduction<br>
-**File:** `Project_05_Dimensionality_Reduction_Pingili.ipynb`<br>
 I used PCA to reduce the number of features in handwritten digit images while retaining 95 percent of variance. I compared training times for a random forest and an SGD classifier before and after PCA. I used t-SNE to plot the digits and see which groups were hard to separate.<br>
 
 ### Project 6 Chapter 10: Artificial Neural Networks<br>
-**File:** `Project_06_Artificial_Neural_Networks_Pingili.ipynb`<br>
 I built a neural network in Keras to recognize handwritten digits. I scaled the pixel values, tested different learning rates, and watched the training and validation curves in TensorBoard. I set up early stopping so training could end after the validation loss went a set number of rounds without improving.<br>
 
 ### Project 7 Chapter 16: Natural Language Processing<br>
-**File:** `Project_07_Natural_Language_Processing_Pingili.ipynb`<br>
 I built an SMS spam filter by cleaning messages, splitting them into words, and turning them into word counts with Bag-of-Words. I trained a neural network in Keras and tested it on separate messages. It reached 98.3 percent accuracy, and the confusion matrix showed that 19 spam messages slipped through.<br>
 
 ## Link to the Project Notebooks<br>
